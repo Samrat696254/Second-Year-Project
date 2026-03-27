@@ -1,0 +1,10 @@
+--- ORDERS TABLE COLUMNS ---
+id
+customer_id
+restaurant_id
+delivery_staff_id
+total_amount
+status
+payment_method
+created_at
+Total orders: 0

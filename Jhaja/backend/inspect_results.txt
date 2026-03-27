@@ -1,0 +1,19 @@
+--- ALL USERS ---
+1: Jivan Tamang (tamangjivan181@gmail.com) - customer
+2: Abhisek  (abhishek987ff@gmail.com) - admin
+3: Samrat (samrat656bhandari@gmail.com) - customer
+4: samrat (samratbhandari626@gmail.com) - customer
+5: samrat (loveusrrlive@gmail.com) - customer
+6: Test (test_admin_debug@example.com) - admin
+7: Test (test_admin_debug2@example.com) - admin
+8: Admin Test (admin.test.new@example.com) - admin
+9: User Test (user.test.new@example.com) - customer
+10: bimal subedi (idebus2024@gmail.com) - customer
+11: Sandesh (bimal54321890@gmail.com) - customer
+12: Admin User (admin@example.com) - admin
+13: Demo Restaurant Owner (owner@example.com) - restaurant
+14: John Doe (john@example.com) - customer
+19: Samrat Bhandari (internationalitahari@gmail.com) - admin
+
+--- ALL ORDERS ---
+ID: 1, Customer: 11, Restaurant: 1, Total: 2010.00, Status: pending
